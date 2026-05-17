@@ -170,8 +170,7 @@ Ses_yazi/
 
 # 👨‍💻 Geliştirici
 
-GitHub:  
-## :contentReference[oaicite:0]{index=0}
+GitHub: [MustafaBite](https://github.com/MustafaBite)
 
 ---
 
